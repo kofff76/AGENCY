@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOOF AGENCY — premium frontend studio</title>
+  <meta name="description" content="KOOF AGENCY — авторские frontend-сайты для артистов, музыкантов, филармоний, фестивалей и творческих проектов." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader"><span>KOOF AGENCY</span><i></i></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="header" data-header>
+    <button class="brand" data-route="home" aria-label="На главную"><span class="brand__mark">✧</span><span>KOOF AGENCY</span></button>
+    <nav class="nav" data-nav>
+      <button data-route="home" class="is-active">О себе</button>
+      <button data-route="portfolio">Портфолио</button>
+      <button data-route="templates">Шаблоны</button>
+      <button data-route="contacts">Контакты</button>
+    </nav>
+    <button class="header__cta magnetic" data-route="contacts">Заказать сайт</button>
+    <button class="burger" data-burger aria-label="Меню"><span></span><span></span></button>
+  </header>
+
+  <main id="app">
+    <section class="page page--home is-active" data-page="home">
+      <section class="hero hero--sphere panel" id="home-hero">
+        <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__bggrid" aria-hidden="true"></div>
+        <div class="hero__neon-name" aria-hidden="true">KOOF AGENCY</div>
+        <div class="hero__left-copy">
+          <p class="eyebrow split-fade">Frontend · Music · Culture · Neon luxury</p>
+          <h1 class="hero__title split-title"><span>KOOF</span><span>AGENCY</span></h1>
+          <p class="hero__lead reveal-up">Авторские сайты для музыкантов, артистов, филармоний, солистов, рок-групп и культурных проектов. Сайт как сцена, статус и визуальный мир.</p>
+          <div class="hero__actions reveal-up">
+            <button class="btn btn--primary magnetic" data-route="portfolio">Смотреть портфолио</button>
+            <button class="btn btn--ghost magnetic" data-route="contacts">Обсудить проект</button>
+          </div>
+        </div>
+        <div class="scroll-hint"><span></span>Scroll</div>
+      </section>
+
+      <section class="about-giant panel" id="about">
+        <div class="about-giant__photo reveal-photo">
+          <img src="assets/img/sergey-blue-lapels.png" alt="Сергей — frontend-разработчик и музыкант">
+          <div class="rings" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+        <div class="about-giant__copy">
+          <p class="eyebrow">Немного о себе</p>
+          <h2 class="display split-title">Сайт должен звучать.</h2>
+          <div class="silver-copy reveal-lines">
+            <p>Меня зовут Сергей. Я профессиональный frontend-разработчик и музыкант.</p>
+            <p>Я окончил Московский государственный институт музыки имени А. Г. Шнитке по специальности академический вокал.</p>
+            <p>Музыкальное образование помогает мне смотреть на сайт не как на набор блоков, а как на сцену: с ритмом, паузой, светом, кульминацией и образом.</p>
+            <p>Я создаю сайты для творческих людей: музыкантов, солистов, филармоний, театров, рок-групп, фестивалей и авторских проектов.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-slider panel" id="services">
+        <div class="section-label">услуги / направления</div>
+        <div class="slider-head">
+          <p class="eyebrow">Creative websites</p>
+          <h2 class="display split-title">Большие сайты для людей сцены.</h2>
+        </div>
+        <div class="service-slider" data-service-slider>
+          <article class="service-slide is-active">
+            <img src="assets/img/service-solists.png" alt="Сайты для солистов">
+            <div class="service-slide__copy"><span>01</span><h3>Солисты</h3><p>Персональные сайты, биография, афиша, репертуар, видео, аудио и форма приглашения.</p></div>
+          </article>
+          <article class="service-slide">
+            <img src="assets/img/service-directors.png" alt="Сайты для дирижёров">
+            <div class="service-slide__copy"><span>02</span><h3>Дирижёры</h3><p>Премиальная страница маэстро: концерты, оркестры, репертуар, пресса и booking.</p></div>
+          </article>
+          <article class="service-slide">
+            <img src="assets/img/service-orchestra.png" alt="Сайты для инструменталистов">
+            <div class="service-slide__copy"><span>03</span><h3>Инструменталисты</h3><p>Музыкальные портфолио с неоновой медиа-подачей, галереей и сценическими блоками.</p></div>
+          </article>
+          <article class="service-slide">
+            <img src="assets/img/project-lounge-silver-1.png" alt="Сайты для коллективов">
+            <div class="service-slide__copy"><span>04</span><h3>Коллективы</h3><p>Оркестры, ансамбли, филармонии, фестивали, каталоги участников и страницы проектов.</p></div>
+          </article>
+        </div>
+        <div class="slider-controls">
+          <button data-prev>←</button>
+          <div class="slider-counter"><b data-current>01</b><span>/04</span></div>
+          <button data-next>→</button>
+        </div>
+      </section>
+
+      <section class="home-contact panel">
+        <div class="footer-glow"></div>
+        <div class="home-contact__content">
+          <p class="eyebrow">Контакты</p>
+          <h2 class="display split-title">Давайте сделаем сайт, который выглядит дорого.</h2>
+          <p class="section-copy reveal-up">Артист, группа, филармония, конкурс, фестиваль или личный бренд — я соберу сайт как визуальную сцену.</p>
+          <div class="contact-line reveal-up">
+            <a href="mailto:sergeysuslenkov7@gmail.com">sergeysuslenkov7@gmail.com</a>
+            <a href="https://t.me/sergeysuslenkov7" target="_blank" rel="noreferrer">Telegram</a>
+          </div>
+        </div>
+        <div class="koof-footer">KOOF STUDIO</div>
+      </section>
+    </section>
+
+    <section class="page page--portfolio" data-page="portfolio">
+      <section class="portfolio-hero panel">
+        <canvas id="cubeCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="yellow-space"></div>
+        <div class="portfolio-hero__copy">
+          <p class="eyebrow">Portfolio</p>
+          <h1 class="display split-title">Жёлтый куб. Портфолио.</h1>
+          <p class="section-copy reveal-up">8 крупных проектных блоков: большая картинка, короткий смысл, кнопка перехода. Нестандартная витрина вместо обычных карточек.</p>
+        </div>
+      </section>
+      <section class="portfolio-grid-section">
+        <div class="portfolio-grid">
+          <article class="portfolio-item"><img src="assets/img/project-lounge-silver-1.png" alt="Проект"><div><span>01 / Artist</span><h3>Сайт солиста</h3><p>Персональный сайт с hero-сценой, медиа и заявкой.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/project-lounge-silver-2.png" alt="Проект"><div><span>02 / Philharmonic</span><h3>Филармония</h3><p>Афиша, новости, коллективы, артисты и каталог.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/service-solists.png" alt="Проект"><div><span>03 / Opera</span><h3>Оперная персона</h3><p>Портретный сайт с luxury-биографией и репертуаром.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/service-directors.png" alt="Проект"><div><span>04 / Maestro</span><h3>Дирижёр</h3><p>Страница маэстро: концерты, пресса, видео и контакты.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/service-orchestra.png" alt="Проект"><div><span>05 / Orchestra</span><h3>Оркестр</h3><p>Каталог коллектива, состав, афиша и медиаблок.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/project-lounge-main.png" alt="Проект"><div><span>06 / Agency</span><h3>Digital agency</h3><p>3D-сцена, кейсы, шаблоны и визуальная презентация.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/project-lounge-silver-3.png" alt="Проект"><div><span>07 / Festival</span><h3>Фестиваль</h3><p>Участники, жюри, программа, новости и заявки.</p><a href="#">Перейти на сайт ↗</a></div></article>
+          <article class="portfolio-item"><img src="assets/img/project-lounge-silver-4.png" alt="Проект"><div><span>08 / Rock band</span><h3>Рок-группа</h3><p>Сцена, клипы, аудио, мерч и концертный календарь.</p><a href="#">Перейти на сайт ↗</a></div></article>
+        </div>
+      </section>
+    </section>
+
+    <section class="page page--templates" data-page="templates">
+      <section class="templates-hero panel">
+        <div class="templates-hero__orb" aria-hidden="true"></div>
+        <div class="templates-hero__copy">
+          <p class="eyebrow">Templates</p>
+          <h1 class="display split-title">Шаблоны как готовые сценические миры.</h1>
+          <p class="section-copy reveal-up">Ярко-жёлтая страница шаблонов: крупные секции, большие preview, понятная адаптация под артиста, группу, фестиваль или агентство.</p>
+        </div>
+      </section>
+      <section class="template-showcase">
+        <article><span>01</span><h3>Opera Diva</h3><p>Тёмно-синий, золото, портрет, афиша, репертуар.</p></article>
+        <article><span>02</span><h3>Rock Band</h3><p>Сцена, дым, клипы, видео, туры, мерч.</p></article>
+        <article><span>03</span><h3>Festival</h3><p>Каталог участников, жюри, новости, программа.</p></article>
+        <article><span>04</span><h3>Philharmonic</h3><p>Афиша, коллективы, артисты, страницы мероприятий.</p></article>
+        <article><span>05</span><h3>Artist Website</h3><p>Биография, медиа, концерты, форма приглашения.</p></article>
+        <article><span>06</span><h3>Creative Agency</h3><p>3D, кейсы, анимации и премиальная подача.</p></article>
+      </section>
+    </section>
+
+    <section class="page page--contacts" data-page="contacts">
+      <section class="contacts-hero panel">
+        <canvas id="greenCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="contacts-hero__copy">
+          <p class="eyebrow">Contact</p>
+          <h1 class="display split-title">Зелёная сфера. Треугольник. Космос.</h1>
+          <p class="section-copy reveal-up">Расскажите о проекте: артист, группа, фестиваль, филармония, конкурс или личный бренд.</p>
+          <div class="contact-buttons">
+            <a class="btn btn--primary" href="mailto:sergeysuslenkov7@gmail.com">Email</a>
+            <a class="btn btn--ghost" href="https://t.me/sergeysuslenkov7" target="_blank" rel="noreferrer">Telegram</a>
+          </div>
+        </div>
+        <form class="contact-form" action="mailto:sergeysuslenkov7@gmail.com" method="post" enctype="text/plain">
+          <label>Имя<input name="name" placeholder="Ваше имя"></label>
+          <label>Проект<input name="project" placeholder="Артист / группа / фестиваль"></label>
+          <label>Контакт<input name="contact" placeholder="Телефон или Telegram"></label>
+          <label>Сообщение<textarea name="message" placeholder="Кратко о задаче"></textarea></label>
+          <button class="btn btn--primary" type="submit">Отправить заявку</button>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
